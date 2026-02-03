@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap: 10px;
+}
+
+.child1, .child2, .child3 {
+    background-color: aqua;
+    color: white;
+}
+
+.child1 {
+    grid-row: span 6;
+    border-radius: 10px;
+}
+
+.child2 {
+    grid-row: span 2;
+    grid-column: span 2;
+    border-radius: 10px;
+}
+
+.child3 {
+    grid-row: span 4;
+    grid-column: span 2;
+    border-radius: 10px;
+}

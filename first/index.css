@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap: 10px;
+}
+
+.child1, .child2, .child3, .child4, .child5, .child6, .child7 {
+    background-color: aqua;
+    color: white;
+    height: 30px;
+}
+
+.child4 {
+    grid-column: span 2;
+}
+
+.child7 {
+    grid-column: span 2;
+}

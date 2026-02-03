@@ -1,0 +1,22 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-rows: 125px 125px 125px 50px 125px 50px;
+    gap: 20px 20px;
+}
+
+.child1, .child2, .child3, .child4, .child5, .child6, .child7 {
+    background-color: rgb(222, 222, 222);
+    border-radius: 10%;
+}
+
+.child1 {
+    grid-row: span 2;
+    grid-column: span 3;
+}
+
